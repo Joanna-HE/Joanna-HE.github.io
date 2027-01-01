@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Dongjiao He</title>
+    <meta name="description" content="Open-source software and research projects by Dongjiao He.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="brand" href="index.html">Dongjiao He</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="projects.html" class="active" aria-current="page">Projects</a>
+                <a href="publications.html">Publications</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="software">
+            <h2>Open-Source Software</h2>
+            <article class="project">
+                <img src="assets/cubicmap.jpg" alt="CubicMap">
+                <div>
+                    <h3>CubicMap</h3>
+                    <p>LiDAR odometry on a cubic-surface map that captures higher-order local geometry analytically, allowing larger voxels in diverse environments.</p>
+                    <div class="paper-links"><a href="https://github.com/ori-drs/CubicMap" target="_blank" rel="noopener">Code (coming soon)</a></div>
+                </div>
+            </article>
+            <article class="project">
+                <img src="assets/ligo.jpg" alt="LIGO">
+                <div>
+                    <h3>LIGO</h3>
+                    <p>Tightly coupled LiDAR-inertial-GNSS odometry for globally referenced localization and real-time mapping, robust to the loss of either GNSS or LiDAR.</p>
+                    <div class="paper-links"><a href="https://doi.org/10.1109/TRO.2025.3530298" target="_blank" rel="noopener">Paper</a> <a href="https://github.com/Joanna-HE/LIGO." target="_blank" rel="noopener">Code</a></div>
+                </div>
+            </article>
+            <article class="project">
+                <img src="assets/point-lio.jpg" alt="Point-LIO">
+                <div>
+                    <h3>Point-LIO</h3>
+                    <p>High-bandwidth LiDAR-inertial odometry that updates the state at each LiDAR point, built for aggressive motion and IMU saturation.</p>
+                    <div class="paper-links"><a href="https://doi.org/10.1002/aisy.202200459" target="_blank" rel="noopener">Paper</a> <a href="https://github.com/hku-mars/Point-LIO" target="_blank" rel="noopener">Code</a> <a href="https://youtu.be/oS83xUs42Uw" target="_blank" rel="noopener">Video</a></div>
+                </div>
+            </article>
+            <article class="project">
+                <img src="assets/ikfom.svg" alt="IKFoM">
+                <div>
+                    <h3>IKFoM</h3>
+                    <p>A toolkit for building iterated error-state Kalman filters on manifolds.</p>
+                    <div class="paper-links"><a href="https://doi.org/10.1109/TIE.2023.3237872" target="_blank" rel="noopener">Paper</a> <a href="https://github.com/hku-mars/IKFoM" target="_blank" rel="noopener">Code</a> <a href="https://youtu.be/sz_ZlDkl6fA" target="_blank" rel="noopener">Video</a></div>
+                </div>
+            </article>
+        </section>
+
+        <section id="projects">
+            <h2>Research Projects</h2>
+            <article class="grant">
+                <h3>Vision-Assisted Ultrasound Tracking and Motion Analysis <span class="time">2026 – Present</span></h3>
+                <p class="paper-venue">Principal Researcher · NIHR, United Kingdom</p>
+                <p>Vision-system research and ultrasound reconstruction.</p>
+            </article>
+            <article class="grant">
+                <h3>Consistent, Low-Drift LiDAR SLAM <span class="time">2021 – 2024</span></h3>
+                <p class="paper-venue">Principal Researcher · University Grants Committee, Hong Kong (17206421)</p>
+                <p>LiDAR SLAM under limited field of view and severe motion distortion, with a focus on the observability of localization and mapping algorithms.</p>
+            </article>
+            <article class="grant">
+                <h3>Active Perception With Collaborative Multi-UAV Systems <span class="time">2022 – 2023</span></h3>
+                <p class="paper-venue">Principal Researcher · China Electronics Technology Group Corporation, Institute of Information Science (200010756)</p>
+                <p>Autonomous perception and localization in high-speed, complex environments.</p>
+            </article>
+            <article class="grant">
+                <h3>High-Maneuverability Flight of Tail-Sitter VTOL UAVs <span class="time">2020 – 2023</span></h3>
+                <p class="paper-venue">Project Contributor · Hong Kong RGC Early Career Scheme (27202219)</p>
+                <p>Real-time, accurate state estimation for trajectory planning and tracking.</p>
+            </article>
+            <article class="grant">
+                <h3>Thermophysical Phenomena in Hydrate Slurry Production <span class="time">2017 – 2019</span></h3>
+                <p class="paper-venue">Project Contributor · National Natural Science Foundation of China (51676122)</p>
+                <p>Influence of metal surface properties on boiling heat transfer.</p>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2027 Dongjiao He</p>
+    </footer>
+</body>
+</html>
